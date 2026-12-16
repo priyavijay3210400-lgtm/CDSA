@@ -1,0 +1,14 @@
+#include<stdio.h>
+void printsum(int a,int b);
+int main()
+{
+    printsum(10,20);
+    printsum(5,7);
+    return 0;
+}
+void printsum(int a,int b)
+{
+    int sum=a+b;
+    printf("sum=%d\n",sum);
+    
+}
