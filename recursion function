@@ -1,0 +1,12 @@
+#include <stdio.h>
+int cmt(int n)
+{
+    if(n == 0)
+        return 0;
+    return 1 + cmt(n / 10);
+}
+int main(void)
+{
+    printf("%d", 123 == 0 ? 1 : cmt(123));
+    return 0;
+}
