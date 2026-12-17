@@ -1,0 +1,12 @@
+#include <stdio.h>
+int sd(int n)
+{
+    if(n == 0)
+        return 0;
+    return (n % 10)+ sd(n / 10);
+}
+int main(void)
+{
+    printf("%d", sd(123));
+    return 0;
+}
