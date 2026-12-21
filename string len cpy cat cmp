@@ -1,0 +1,17 @@
+#include<stdio.h>
+#include<string.h>
+int main()
+{ 
+    char a[30] = "Hello", b[30] = "World", c[30];
+    int r;
+    printf("string(a) = %d\n", (int)strlen(a));
+    strcpy(c, a);
+    printf("strcpy -> c = %s\n", c);
+    strcat(c, b);
+    printf("strcat -> c = %s\n", c);
+    r = strcmp(a, b);
+    if (r == 0)     printf("strcmp -> equal\n");
+    else if (r < 0) printf("strcmp -> a comes first\n");
+    else            printf("strcmp -> b comes first\n");
+    return 0;
+}
