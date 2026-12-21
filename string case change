@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main()
+{  
+    char s[] = "Hello c ";
+    int i;
+    for (i = 0; s[i] != '\0'; i ++)
+        if (s[i] >= 'a' && s[i] <= 'z')
+            s[i] = s[i] - 32;
+     printf("Upper; %s\n", s);
+    for (i = 0; s[i] != '\0'; i++)
+        if (s[i] >= 'A' && s[i] <= 'z')
+            s[i] = s[i] + 32;
+    printf("Lower: %s\n", s);
+    return 0;
+    
+}
