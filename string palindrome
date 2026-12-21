@@ -1,0 +1,15 @@
+#include<stdio.h>
+#include<string.h>
+int main()
+{  
+    char s[] = "madam";
+    int i = 0, j = strlen(s) - 1, ok = 1;
+    while (i < j){
+        if (s[i] != s[j]) { ok = 0; break; }
+        i++; j--;
+        
+    } 
+    if (ok) printf("%s is a palindrome\n", s);
+    else    printf("%s is not a palindrome\n", s);
+    return 0;
+}
