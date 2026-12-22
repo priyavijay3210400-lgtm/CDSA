@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main(void)
+{
+    int a, b, sum;
+    int *p = &a, *q = &b;
+    printf("Enter two number :");
+    if (scanf("%d %d", p, q) != 2)
+    sum = *p + *q;
+    printf("Sum = %d\n", sum);
+    return 0;
+}
