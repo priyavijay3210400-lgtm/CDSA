@@ -1,0 +1,7 @@
+#include<stdio.h>
+int main(void)
+{
+    int n = 7; char c = '2';
+    void *v = &n;
+    printf("%d\n", *(int *) v);
+}
